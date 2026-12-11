@@ -1,0 +1,11 @@
+{
+  "video_codec": "h264",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration": 10.0,
+  "duration_tolerance": 0.2,
+  "audio_codec": "aac",
+  "sample_rate": 48000,
+  "require_audio": true
+}
